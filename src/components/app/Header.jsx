@@ -68,7 +68,9 @@ const Header = props => {
             <div className='col-xs-4 padding-0' style={{textAlign: 'center'}}>
               <SearchInput size='small' style={{width: '100%'}} placeholder={t('search.input_placeholder')} />
             </div>
-            <div className='col-xs-1' />
+            <div className='col-xs-1' style={{textAlign: 'center'}}>
+              <span style={{background: '#e53935', color: '#fff', fontSize: '11px', fontWeight: 'bold', padding: '2px 8px', borderRadius: '4px', letterSpacing: '1px'}}>LOCAL DEV</span>
+            </div>
             <HeaderControls />
           </div>
         </Toolbar>

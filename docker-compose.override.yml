@@ -14,3 +14,4 @@ services:
     restart: on-failure
     volumes:
       - .:/app:z
+      - /app/node_modules
