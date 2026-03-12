@@ -45,6 +45,8 @@ ADD start.sh /app/
 RUN chmod +x start.sh
 
 ADD set_build_version.sh /app/
+# Normalize line endings for Windows checkouts
+RUN sed -i 's/\r$//' set_build_version.sh
 RUN chmod +X set_build_version.sh
 
 ARG SOURCE_COMMIT

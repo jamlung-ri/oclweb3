@@ -1,5 +1,3 @@
-version: '3'
-
 services:
   web:
     image: openconceptlab/oclweb3:${TAG-latest}

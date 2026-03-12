@@ -130,6 +130,9 @@ module.exports = (env) => {
     ],
     resolve: {
       extensions: ['.js', '.jsx'],
+      alias: {
+        'ocl-analytics-web': path.resolve(__dirname, 'src/common/plugins/ocl-analytics-web-stub.js'),
+      },
     },
   };
 };
