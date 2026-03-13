@@ -14,6 +14,15 @@ OCL TermBrowser v3 user interface for terminology management using an OCL Termin
 2. Visit http://localhost:4002
 
 
+### Authenticate via Browser Console (Dev)
+When running against a remote API (e.g. `https://api.openconceptlab.org`), you can authenticate by pasting the following into your browser console. Replace `[user_id]` and `[token]` with your OCL username and API token.
+
+```js
+fetch('https://api.openconceptlab.org/users/[user_id]/', {headers: {Authorization: 'Token [token]'}})
+  .then(r => r.json())
+  .then(u => { localStorage.setItem('token', '[token]'); localStorage.setItem('user', JSON.stringify(u)); location.reload(); })
+```
+
 ### Eslint
 docker exec -it <container_name> bash -c "eslint src/ --ext=.js*"
 
