@@ -35,7 +35,7 @@
     "react-native-rss-parser": "^1.5.1",
     "react-quill": "^2.0.0",
     "react-router-dom": "^5.3.4",
-    "react-virtuoso": "^4.18.7",
+    "react-virtuoso": "^4.18.10",
     "react-window": "^1.8.11",
     "remark-gfm": "^4.0.1",
     "stacktrace-js": "^2.0.2",
